@@ -1,0 +1,9 @@
+# PyTorch (torch + torchaudio) is installed first by install.py, matched to your computer (CPU / NVIDIA / Mac).
+faster-whisper>=1.1,<2
+rapidfuzz>=3,<4
+uroman>=1.3,<2
+av>=14,<19
+numpy>=1.26,<3
+silero-vad==6.2.1
+pyloudnorm>=0.1.1,<1
+scipy>=1.10,<2

@@ -1,0 +1,22 @@
+# private environment and caches
+.venv/
+__pycache__/
+*.pyc
+output/*
+!output/.gitkeep
+# never commit videos
+input/*
+!input/PUT-CLIPS-AND-SCRIPT-HERE.txt
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.m4v
+*.webm
+*.mts
+*.m2ts
+*.wav
+# never commit downloaded packages or archives
+*.whl
+*.zip
+.venv-tools/

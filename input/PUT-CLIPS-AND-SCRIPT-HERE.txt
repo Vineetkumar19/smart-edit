@@ -1,0 +1,2 @@
+Put your clips here (they are used in file-name order) together with script.txt.
+Your original files are never changed.
